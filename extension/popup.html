@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <style>
+      body {
+        margin: 0;
+        width: 280px;
+        font-family: ui-sans-serif, system-ui, "Segoe UI", Roboto, sans-serif;
+        font-size: 13px;
+        color: #f2f3f5;
+        background: #15171c;
+      }
+      header {
+        padding: 12px 14px;
+        background: #5624d0;
+        font-weight: 600;
+      }
+      main {
+        padding: 12px 14px;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+      }
+      .estado {
+        padding: 8px 10px;
+        border-radius: 6px;
+        background: #21242c;
+        font-size: 12px;
+        line-height: 1.45;
+      }
+      .ok {
+        color: #7ee2a8;
+      }
+      .mal {
+        color: #ff8a80;
+      }
+      code {
+        background: #2b2f39;
+        padding: 1px 4px;
+        border-radius: 3px;
+        font-size: 11px;
+      }
+      ol {
+        margin: 0;
+        padding-left: 18px;
+        font-size: 12px;
+        color: #b9bec8;
+        line-height: 1.6;
+      }
+      button {
+        all: unset;
+        text-align: center;
+        cursor: pointer;
+        padding: 7px 0;
+        border-radius: 6px;
+        background: #2b2f39;
+        font-size: 12px;
+      }
+      button:hover {
+        background: #363b47;
+      }
+    </style>
+  </head>
+  <body>
+    <header>Traductor en español</header>
+    <main>
+      <div class="estado" id="estado">Comprobando el servidor local...</div>
+      <button id="recargar">Volver a comprobar</button>
+      <ol>
+        <li>Arranca el servidor: <code>./iniciar.sh</code></li>
+        <li>Abre una clase en Udemy y activa los subtitulos en ingles (CC).</li>
+        <li>Pulsa <strong>Activar</strong> en el panel de abajo a la derecha, o <code>Alt+T</code>.</li>
+      </ol>
+    </main>
+    <script src="popup.js"></script>
+  </body>
+</html>

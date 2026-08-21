@@ -1,0 +1,16 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
+
+# IDE
+.idea/
+
+# Modelos de voz (grandes, descargados con instalar.sh)
+servidor/voces/*.onnx
+
+# Caché
+bitacora/

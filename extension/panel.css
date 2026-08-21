@@ -1,0 +1,110 @@
+.ues-panel {
+  position: fixed;
+  right: 16px;
+  bottom: 16px;
+  z-index: 2147483000;
+  width: 260px;
+  font-family: ui-sans-serif, system-ui, "Segoe UI", Roboto, sans-serif;
+  font-size: 13px;
+  line-height: 1.4;
+  color: #f2f3f5;
+  background: rgba(20, 22, 28, 0.94);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 10px;
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.45);
+  backdrop-filter: blur(6px);
+  overflow: hidden;
+}
+
+.ues-cabecera {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 10px;
+  background: rgba(255, 255, 255, 0.06);
+  cursor: default;
+}
+
+.ues-titulo {
+  font-weight: 600;
+  letter-spacing: 0.2px;
+}
+
+.ues-plegar {
+  all: unset;
+  cursor: pointer;
+  width: 20px;
+  height: 20px;
+  text-align: center;
+  border-radius: 4px;
+  color: #cfd2d8;
+}
+.ues-plegar:hover {
+  background: rgba(255, 255, 255, 0.12);
+}
+
+.ues-cuerpo {
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.ues-plegado .ues-cuerpo {
+  display: none;
+}
+
+.ues-interruptor {
+  all: unset;
+  cursor: pointer;
+  text-align: center;
+  padding: 7px 0;
+  border-radius: 6px;
+  font-weight: 600;
+  background: #5624d0;
+  color: #fff;
+}
+.ues-interruptor:hover {
+  background: #6a35e8;
+}
+.ues-activo .ues-interruptor {
+  background: #1e8e4a;
+}
+.ues-activo .ues-interruptor:hover {
+  background: #23a355;
+}
+
+.ues-estado {
+  font-size: 11.5px;
+  color: #a9aeb8;
+  min-height: 16px;
+}
+.ues-error .ues-estado {
+  color: #ff8a80;
+}
+
+.ues-fila {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 11.5px;
+  color: #c8ccd4;
+}
+.ues-fila input[type="range"] {
+  flex: 1;
+  accent-color: #8a6bff;
+  max-width: 130px;
+}
+
+.ues-linea {
+  font-size: 12px;
+  color: #e8eaf0;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  padding-top: 8px;
+  min-height: 18px;
+  max-height: 64px;
+  overflow: hidden;
+}
+.ues-linea:empty {
+  display: none;
+}
